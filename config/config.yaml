@@ -1,0 +1,15 @@
+﻿app:
+  name: "order-service"
+  version: "0.1.0"
+http:
+  host: "0.0.0.0"
+  port: "8080"
+consumer:
+  brokers: ["kafka:29092"]
+  topic: "orders"
+  group_id: order-consumer
+  max_retry: 5
+producer:
+  brokers: ["kafka:29092"]
+  topic: "dlq_orders"
+ 
